@@ -1,0 +1,5 @@
+---
+title: "About the studio | Otterlight Dental Studio"
+description: "How a one-chair practice on Alder Street became Otterlight Dental Studio: the story, the team, the principles we treat by, and calm dentistry in Burlington since 2014."
+layout: about
+---

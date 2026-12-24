@@ -1,0 +1,4 @@
+---
+title: "Otterlight Dental Studio | Calm, friendly dentistry in Burlington, Vermont"
+description: "Otterlight is a calm dental studio in Burlington, Vermont. Checkups, fillings, aligners and kids' care, with written treatment plans and prices before anything starts."
+---

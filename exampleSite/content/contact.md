@@ -1,0 +1,5 @@
+---
+title: "Contact and booking | Otterlight Dental Studio"
+description: "Write to the Otterlight front desk to book a first visit, ask about a plan or check your insurance. Studio hours, the address on Alder Street in Burlington, and same-day toothache slots."
+layout: contact
+---
