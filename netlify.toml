@@ -1,3 +1,6 @@
 [build]
   command = "hugo -s exampleSite --themesDir ../.. --theme repo --minify"
   publish = "exampleSite/public"
+
+[build.environment]
+  HUGO_VERSION = "0.173.0"
